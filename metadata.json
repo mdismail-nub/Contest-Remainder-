@@ -1,0 +1,6 @@
+{
+  "name": "ContestPulse",
+  "description": "Never Miss Another Programming Contest. Premium dashboard to track, schedule, and analyze competitive programming contests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
